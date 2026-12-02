@@ -13,18 +13,10 @@ const template = await readFile(join(raiz, "site", "home.template.html"), "utf8"
 
 const escapar = (s = "") => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-const linhas = (cfg.demos ?? []).map((d) => {
+const publicas = (cfg.demos ?? []).filter((d) => d.status !== "modelo");
+const linhas = publicas.map((d) => {
   const meta = [d.segmento, d.bairro].filter(Boolean).join(" · ");
   const status = escapar(d.status ?? "demo");
-  if (d.status === "modelo") {
-    return `      <li>
-        <div class="item-interno">
-          <span class="item-nome">${escapar(d.nome)}</span>
-          <span class="item-status">${status}</span>
-          <span class="item-meta">${escapar(meta)} · ${escapar(d.observacao ?? "")} <a href="${escapar(d.link)}">abrir modelo</a></span>
-        </div>
-      </li>`;
-  }
   return `      <li>
         <a class="item" href="${escapar(d.link)}">
           <span class="item-nome">${escapar(d.nome)}</span>
@@ -35,9 +27,9 @@ const linhas = (cfg.demos ?? []).map((d) => {
 });
 
 const html = template
-  .replaceAll("{{DEMOS_LISTA}}", linhas.join("\n"))
-  .replaceAll("{{TOTAL}}", String((cfg.demos ?? []).length))
+  .replaceAll("{{DEMOS_LISTA}}", linhas.join("\n") || '      <li><div class="item-interno"><span class="item-meta">Novas demonstrações em preparação.</span></div></li>')
+  .replaceAll("{{TOTAL}}", String(publicas.length))
   .replaceAll("{{ATUALIZADO}}", escapar(cfg.atualizado ?? ""));
 
 await writeFile(join(raiz, "index.html"), html, "utf8");
-console.log(`index.html gerado com ${(cfg.demos ?? []).length} entrada(s).`);
+console.log(`index.html gerado com ${publicas.length} demo(s) pública(s).`);

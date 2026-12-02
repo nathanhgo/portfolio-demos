@@ -55,3 +55,15 @@ não diz: decisão, beco sem saída, armadilha.
 - Kareca: número com WhatsApp, formas de pagamento, preços além da promoção de R$ 59.
 - Cobra: horário, linhas de produto reais, se faz entrega, formas de pagamento.
 - Stylus: horário por loja, se cada loja tem WhatsApp próprio, autorização das fotos e preços.
+## 2026-09-29 — demos ganharam caminho de volta
+
+- Rodapé de cada demo com link para o portfólio e CTA de WhatsApp (item 12 da auditoria)
+- Home gerada: WhatsApp virou o CTA principal, com o portfólio no rodapé
+- `_template` sem travessões; títulos/descrições encurtados e og tags nas três demos
+
+
+## 2026-12-02: recomeço
+
+- As três demos de Jacareí saíram do ar (continuam no histórico do git)
+- Oferta: criação e manutenção de sites, para pequenos negócios de todo o Brasil
+- A home não lista mais o modelo interno

@@ -1,9 +1,9 @@
-# Demos — páginas de demonstração para comércio de bairro
+# Demos — sites de demonstração para pequenos negócios
 
 Demos é o material de venda do serviço de presença digital para micro comércios: cada pasta em
 `demos/` é uma landing page de uma página, feita **antes** de existir cliente, para ser mostrada no
 celular do dono do negócio. O contexto do produto (preço, escopo, abordagem) vive em
-`~/Documentos/CodeInProgress/renda-extra/` — este repositório é a execução.
+`~/Documentos/CodeInProgress/freela-sites/` — este repositório é a execução.
 
 ## Mapa dos documentos
 

@@ -54,7 +54,7 @@ const home = join(raiz, "index.html");
 if (!(await existe(home))) problemas.push("index.html não existe — rode `node scripts/build-home.mjs`");
 else {
   const html = await readFile(home, "utf8");
-  for (const d of demos) if (!html.includes(d.link)) problemas.push(`home desatualizada: não lista ${d.slug} (rode o build)`);
+  for (const d of demos) if (d.status !== "modelo" && !html.includes(d.link)) problemas.push(`home desatualizada: não lista ${d.slug} (rode o build)`);
   const hrefs = [...html.matchAll(/href="(\.\/[^"]+)"/g)].map((m) => m[1]);
   for (const h of hrefs) {
     const alvo = resolve(raiz, h);
