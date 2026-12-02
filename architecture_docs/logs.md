@@ -67,3 +67,9 @@ não diz: decisão, beco sem saída, armadilha.
 - As três demos de Jacareí saíram do ar (continuam no histórico do git)
 - Oferta: criação e manutenção de sites, para pequenos negócios de todo o Brasil
 - A home não lista mais o modelo interno
+
+## 2026-12-02: primeira leva de 10 demos
+
+- Geradas por ~/Documentos/CodeInProgress/freela-sites/gerar_demos.py (não editar o HTML das demos na mão)
+- Fotos dos perfis públicos no Google; estudio-car e alfa-studio-automotivo usam uma imagem ilustrativa da Wikimedia Commons com crédito no rodapé
+- Status "pronta" significa sem marcação TROCAR; os dados ainda precisam ser confirmados pelo dono

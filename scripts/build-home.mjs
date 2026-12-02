@@ -16,7 +16,7 @@ const escapar = (s = "") => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;",
 const publicas = (cfg.demos ?? []).filter((d) => d.status !== "modelo");
 const linhas = publicas.map((d) => {
   const meta = [d.segmento, d.bairro].filter(Boolean).join(" · ");
-  const status = escapar(d.status ?? "demo");
+  const status = "prévia";
   return `      <li>
         <a class="item" href="${escapar(d.link)}">
           <span class="item-nome">${escapar(d.nome)}</span>

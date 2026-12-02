@@ -10,6 +10,96 @@
       "status": "modelo",
       "link": "./demos/_template/",
       "observacao": "Dados fictícios. Copie esta pasta para criar uma demo nova."
+    },
+    {
+      "slug": "rei-clean",
+      "nome": "Rei Clean",
+      "segmento": "limpeza de estofados e ar-condicionado",
+      "bairro": "Maringá, PR",
+      "status": "pronta",
+      "link": "./demos/rei-clean/",
+      "observacao": ""
+    },
+    {
+      "slug": "tortolacar-detail",
+      "nome": "TortolaCar Detail",
+      "segmento": "estética automotiva",
+      "bairro": "Maringá, PR",
+      "status": "pronta",
+      "link": "./demos/tortolacar-detail/",
+      "observacao": ""
+    },
+    {
+      "slug": "fj-car-service",
+      "nome": "FJ Car Service",
+      "segmento": "estética automotiva",
+      "bairro": "Maringá, PR",
+      "status": "pronta",
+      "link": "./demos/fj-car-service/",
+      "observacao": ""
+    },
+    {
+      "slug": "loft-beauty",
+      "nome": "Loft Beauty",
+      "segmento": "salão de beleza",
+      "bairro": "Sorriso, MT",
+      "status": "pronta",
+      "link": "./demos/loft-beauty/",
+      "observacao": ""
+    },
+    {
+      "slug": "salao-issa-dilly",
+      "nome": "Salão Issa Dilly",
+      "segmento": "salão de beleza e head spa",
+      "bairro": "Sorriso, MT",
+      "status": "pronta",
+      "link": "./demos/salao-issa-dilly/",
+      "observacao": ""
+    },
+    {
+      "slug": "estudio-car",
+      "nome": "Estúdio Car",
+      "segmento": "lava-rápido e estética automotiva",
+      "bairro": "Sorriso, MT",
+      "status": "pronta",
+      "link": "./demos/estudio-car/",
+      "observacao": ""
+    },
+    {
+      "slug": "alfa-studio-automotivo",
+      "nome": "Alfa Studio Automotivo",
+      "segmento": "funilaria e pintura automotiva",
+      "bairro": "Luís Eduardo Magalhães, BA",
+      "status": "pronta",
+      "link": "./demos/alfa-studio-automotivo/",
+      "observacao": ""
+    },
+    {
+      "slug": "new-face-estetica",
+      "nome": "New Face Estética",
+      "segmento": "estética",
+      "bairro": "Caldas Novas, GO",
+      "status": "pronta",
+      "link": "./demos/new-face-estetica/",
+      "observacao": ""
+    },
+    {
+      "slug": "das-bellas",
+      "nome": "Das Bellas",
+      "segmento": "centro de beleza",
+      "bairro": "Luís Eduardo Magalhães, BA",
+      "status": "pronta",
+      "link": "./demos/das-bellas/",
+      "observacao": ""
+    },
+    {
+      "slug": "realce-bronze",
+      "nome": "Realce Bronze",
+      "segmento": "bronzeamento e estética",
+      "bairro": "Luís Eduardo Magalhães, BA",
+      "status": "pronta",
+      "link": "./demos/realce-bronze/",
+      "observacao": ""
     }
   ]
 }
