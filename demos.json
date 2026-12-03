@@ -111,15 +111,6 @@
       "observacao": ""
     },
     {
-      "slug": "vm-estetica-automotiva",
-      "nome": "VM Estética Automotiva",
-      "segmento": "estética automotiva e de motos",
-      "bairro": "Maringá, PR",
-      "status": "pronta",
-      "link": "./demos/vm-estetica-automotiva/",
-      "observacao": ""
-    },
-    {
       "slug": "ps-detail",
       "nome": "PS Detail",
       "segmento": "estética automotiva",
