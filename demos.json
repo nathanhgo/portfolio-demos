@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-03",
   "nota": "Status: modelo (referência interna) · pendente (demo feita, faltam confirmações do dono, marcadas com TROCAR no HTML) · pronta (nada pendente).",
   "demos": [
     {
@@ -99,6 +99,96 @@
       "bairro": "Luís Eduardo Magalhães, BA",
       "status": "pronta",
       "link": "./demos/realce-bronze/",
+      "observacao": ""
+    },
+    {
+      "slug": "eco-estetica",
+      "nome": "ECO Estética",
+      "segmento": "lava-rápido e estética automotiva",
+      "bairro": "Maringá, PR",
+      "status": "pronta",
+      "link": "./demos/eco-estetica/",
+      "observacao": ""
+    },
+    {
+      "slug": "vm-estetica-automotiva",
+      "nome": "VM Estética Automotiva",
+      "segmento": "estética automotiva e de motos",
+      "bairro": "Maringá, PR",
+      "status": "pronta",
+      "link": "./demos/vm-estetica-automotiva/",
+      "observacao": ""
+    },
+    {
+      "slug": "ps-detail",
+      "nome": "PS Detail",
+      "segmento": "estética automotiva",
+      "bairro": "Maringá, PR",
+      "status": "pronta",
+      "link": "./demos/ps-detail/",
+      "observacao": ""
+    },
+    {
+      "slug": "sofa-e-vidro-limpo",
+      "nome": "Sofá & Vidro Limpo",
+      "segmento": "limpeza de estofados e vidros",
+      "bairro": "Maringá, PR",
+      "status": "pronta",
+      "link": "./demos/sofa-e-vidro-limpo/",
+      "observacao": ""
+    },
+    {
+      "slug": "la-cuidare",
+      "nome": "Lá Cuidarê",
+      "segmento": "massoterapia e terapias integrativas",
+      "bairro": "Sorriso, MT",
+      "status": "pronta",
+      "link": "./demos/la-cuidare/",
+      "observacao": ""
+    },
+    {
+      "slug": "selectos-detalhamento",
+      "nome": "Selectos",
+      "segmento": "detalhamento automotivo",
+      "bairro": "Sorriso, MT",
+      "status": "pronta",
+      "link": "./demos/selectos-detalhamento/",
+      "observacao": ""
+    },
+    {
+      "slug": "maos-de-cera",
+      "nome": "Mãos de Cera",
+      "segmento": "depilação e estética",
+      "bairro": "Caldas Novas, GO",
+      "status": "pronta",
+      "link": "./demos/maos-de-cera/",
+      "observacao": ""
+    },
+    {
+      "slug": "studio-tracy-evelyn",
+      "nome": "Studio Tracy Evelyn",
+      "segmento": "salão, maquiagem e unhas",
+      "bairro": "Caldas Novas, GO",
+      "status": "pronta",
+      "link": "./demos/studio-tracy-evelyn/",
+      "observacao": ""
+    },
+    {
+      "slug": "sullivan-car",
+      "nome": "Sullivan Car",
+      "segmento": "estética automotiva",
+      "bairro": "Luís Eduardo Magalhães, BA",
+      "status": "pronta",
+      "link": "./demos/sullivan-car/",
+      "observacao": ""
+    },
+    {
+      "slug": "av-beauty",
+      "nome": "AV Beauty",
+      "segmento": "salão de beleza",
+      "bairro": "Luís Eduardo Magalhães, BA",
+      "status": "pronta",
+      "link": "./demos/av-beauty/",
       "observacao": ""
     }
   ]

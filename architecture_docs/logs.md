@@ -73,3 +73,7 @@ não diz: decisão, beco sem saída, armadilha.
 - Geradas por ~/Documentos/CodeInProgress/freela-sites/gerar_demos.py (não editar o HTML das demos na mão)
 - Fotos dos perfis públicos no Google; estudio-car e alfa-studio-automotivo usam uma imagem ilustrativa da Wikimedia Commons com crédito no rodapé
 - Status "pronta" significa sem marcação TROCAR; os dados ainda precisam ser confirmados pelo dono
+
+## 2026-12-03: leva 2 (10 demos)
+
+- Placas de veículo borradas pelo gerador (dicionário PLACAS)
