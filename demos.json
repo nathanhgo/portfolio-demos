@@ -181,6 +181,96 @@
       "status": "pronta",
       "link": "./demos/av-beauty/",
       "observacao": ""
+    },
+    {
+      "slug": "black-studio",
+      "nome": "Black Studio",
+      "segmento": "estética automotiva",
+      "bairro": "Chapecó, SC",
+      "status": "pronta",
+      "link": "./demos/black-studio/",
+      "observacao": ""
+    },
+    {
+      "slug": "joacarwash",
+      "nome": "Joacarwash",
+      "segmento": "centro de estética automotiva",
+      "bairro": "Chapecó, SC",
+      "status": "pronta",
+      "link": "./demos/joacarwash/",
+      "observacao": ""
+    },
+    {
+      "slug": "limpo-facil",
+      "nome": "Limpo Fácil",
+      "segmento": "limpeza de estofados, tapetes e cobertores",
+      "bairro": "Chapecó, SC",
+      "status": "pronta",
+      "link": "./demos/limpo-facil/",
+      "observacao": ""
+    },
+    {
+      "slug": "super-limpo",
+      "nome": "Super Limpo",
+      "segmento": "limpeza de estofados",
+      "bairro": "Chapecó e Xanxerê, SC",
+      "status": "pronta",
+      "link": "./demos/super-limpo/",
+      "observacao": ""
+    },
+    {
+      "slug": "pet-spa-petrolina",
+      "nome": "PET SPA Petrolina",
+      "segmento": "pet shop, banho, tosa e creche",
+      "bairro": "Petrolina, PE",
+      "status": "pronta",
+      "link": "./demos/pet-spa-petrolina/",
+      "observacao": ""
+    },
+    {
+      "slug": "porto-blanc",
+      "nome": "Porto Blanc Pet Shop",
+      "segmento": "pet shop e clínica veterinária",
+      "bairro": "Petrolina, PE",
+      "status": "pronta",
+      "link": "./demos/porto-blanc/",
+      "observacao": ""
+    },
+    {
+      "slug": "veron-clean",
+      "nome": "Veron Clean",
+      "segmento": "lava-jato e estética automotiva",
+      "bairro": "Petrolina, PE",
+      "status": "pronta",
+      "link": "./demos/veron-clean/",
+      "observacao": ""
+    },
+    {
+      "slug": "cabral-lavajato",
+      "nome": "Cabral Lavajato",
+      "segmento": "lava-jato e estética automotiva",
+      "bairro": "Rio Verde, GO",
+      "status": "pronta",
+      "link": "./demos/cabral-lavajato/",
+      "observacao": ""
+    },
+    {
+      "slug": "carvalho-planejados",
+      "nome": "Carvalho Móveis Planejados",
+      "segmento": "móveis planejados",
+      "bairro": "Rio Verde, GO",
+      "status": "pronta",
+      "link": "./demos/carvalho-planejados/",
+      "observacao": ""
+    },
+    {
+      "slug": "val-pet",
+      "nome": "Val Pet",
+      "segmento": "pet shop e tosa",
+      "bairro": "Petrolina, PE",
+      "status": "pronta",
+      "link": "./demos/val-pet/",
+      "observacao": ""
     }
   ]
 }

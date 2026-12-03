@@ -81,3 +81,5 @@ não diz: decisão, beco sem saída, armadilha.
 ## 2026-12-03: VM Estética retirada
 
 - Recusou; demo removida e slug em REMOVIDAS no gerador
+
+## 2026-12-03: leva 3 (10 demos) em Chapecó, Petrolina e Rio Verde
