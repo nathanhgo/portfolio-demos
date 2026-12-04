@@ -201,15 +201,6 @@
       "observacao": ""
     },
     {
-      "slug": "limpo-facil",
-      "nome": "Limpo Fácil",
-      "segmento": "limpeza de estofados, tapetes e cobertores",
-      "bairro": "Chapecó, SC",
-      "status": "pronta",
-      "link": "./demos/limpo-facil/",
-      "observacao": ""
-    },
-    {
       "slug": "super-limpo",
       "nome": "Super Limpo",
       "segmento": "limpeza de estofados",
