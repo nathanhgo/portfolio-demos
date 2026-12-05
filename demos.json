@@ -16,6 +16,7 @@
       "nome": "Rei Clean",
       "segmento": "limpeza de estofados e ar-condicionado",
       "bairro": "Maringá, PR",
+      "data": "2026-12-02",
       "status": "pronta",
       "link": "./demos/rei-clean/",
       "observacao": ""
@@ -25,6 +26,7 @@
       "nome": "TortolaCar Detail",
       "segmento": "estética automotiva",
       "bairro": "Maringá, PR",
+      "data": "2026-12-02",
       "status": "pronta",
       "link": "./demos/tortolacar-detail/",
       "observacao": ""
@@ -34,6 +36,7 @@
       "nome": "FJ Car Service",
       "segmento": "estética automotiva",
       "bairro": "Maringá, PR",
+      "data": "2026-12-02",
       "status": "pronta",
       "link": "./demos/fj-car-service/",
       "observacao": ""
@@ -43,6 +46,7 @@
       "nome": "Loft Beauty",
       "segmento": "salão de beleza",
       "bairro": "Sorriso, MT",
+      "data": "2026-12-02",
       "status": "pronta",
       "link": "./demos/loft-beauty/",
       "observacao": ""
@@ -52,6 +56,7 @@
       "nome": "Salão Issa Dilly",
       "segmento": "salão de beleza e head spa",
       "bairro": "Sorriso, MT",
+      "data": "2026-12-02",
       "status": "pronta",
       "link": "./demos/salao-issa-dilly/",
       "observacao": ""
@@ -61,6 +66,7 @@
       "nome": "Estúdio Car",
       "segmento": "lava-rápido e estética automotiva",
       "bairro": "Sorriso, MT",
+      "data": "2026-12-02",
       "status": "pronta",
       "link": "./demos/estudio-car/",
       "observacao": ""
@@ -70,6 +76,7 @@
       "nome": "Alfa Studio Automotivo",
       "segmento": "funilaria e pintura automotiva",
       "bairro": "Luís Eduardo Magalhães, BA",
+      "data": "2026-12-02",
       "status": "pronta",
       "link": "./demos/alfa-studio-automotivo/",
       "observacao": ""
@@ -79,6 +86,7 @@
       "nome": "New Face Estética",
       "segmento": "estética",
       "bairro": "Caldas Novas, GO",
+      "data": "2026-12-02",
       "status": "pronta",
       "link": "./demos/new-face-estetica/",
       "observacao": ""
@@ -88,6 +96,7 @@
       "nome": "Das Bellas",
       "segmento": "centro de beleza",
       "bairro": "Luís Eduardo Magalhães, BA",
+      "data": "2026-12-02",
       "status": "pronta",
       "link": "./demos/das-bellas/",
       "observacao": ""
@@ -97,6 +106,7 @@
       "nome": "Realce Bronze",
       "segmento": "bronzeamento e estética",
       "bairro": "Luís Eduardo Magalhães, BA",
+      "data": "2026-12-02",
       "status": "pronta",
       "link": "./demos/realce-bronze/",
       "observacao": ""
@@ -106,6 +116,7 @@
       "nome": "ECO Estética",
       "segmento": "lava-rápido e estética automotiva",
       "bairro": "Maringá, PR",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/eco-estetica/",
       "observacao": ""
@@ -115,6 +126,7 @@
       "nome": "PS Detail",
       "segmento": "estética automotiva",
       "bairro": "Maringá, PR",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/ps-detail/",
       "observacao": ""
@@ -124,6 +136,7 @@
       "nome": "Sofá & Vidro Limpo",
       "segmento": "limpeza de estofados e vidros",
       "bairro": "Maringá, PR",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/sofa-e-vidro-limpo/",
       "observacao": ""
@@ -133,6 +146,7 @@
       "nome": "Lá Cuidarê",
       "segmento": "massoterapia e terapias integrativas",
       "bairro": "Sorriso, MT",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/la-cuidare/",
       "observacao": ""
@@ -142,6 +156,7 @@
       "nome": "Selectos",
       "segmento": "detalhamento automotivo",
       "bairro": "Sorriso, MT",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/selectos-detalhamento/",
       "observacao": ""
@@ -151,6 +166,7 @@
       "nome": "Mãos de Cera",
       "segmento": "depilação e estética",
       "bairro": "Caldas Novas, GO",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/maos-de-cera/",
       "observacao": ""
@@ -160,6 +176,7 @@
       "nome": "Studio Tracy Evelyn",
       "segmento": "salão, maquiagem e unhas",
       "bairro": "Caldas Novas, GO",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/studio-tracy-evelyn/",
       "observacao": ""
@@ -169,6 +186,7 @@
       "nome": "Sullivan Car",
       "segmento": "estética automotiva",
       "bairro": "Luís Eduardo Magalhães, BA",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/sullivan-car/",
       "observacao": ""
@@ -178,6 +196,7 @@
       "nome": "AV Beauty",
       "segmento": "salão de beleza",
       "bairro": "Luís Eduardo Magalhães, BA",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/av-beauty/",
       "observacao": ""
@@ -187,6 +206,7 @@
       "nome": "Black Studio",
       "segmento": "estética automotiva",
       "bairro": "Chapecó, SC",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/black-studio/",
       "observacao": ""
@@ -196,6 +216,7 @@
       "nome": "Joacarwash",
       "segmento": "centro de estética automotiva",
       "bairro": "Chapecó, SC",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/joacarwash/",
       "observacao": ""
@@ -205,6 +226,7 @@
       "nome": "Super Limpo",
       "segmento": "limpeza de estofados",
       "bairro": "Chapecó e Xanxerê, SC",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/super-limpo/",
       "observacao": ""
@@ -214,6 +236,7 @@
       "nome": "PET SPA Petrolina",
       "segmento": "pet shop, banho, tosa e creche",
       "bairro": "Petrolina, PE",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/pet-spa-petrolina/",
       "observacao": ""
@@ -223,6 +246,7 @@
       "nome": "Porto Blanc Pet Shop",
       "segmento": "pet shop e clínica veterinária",
       "bairro": "Petrolina, PE",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/porto-blanc/",
       "observacao": ""
@@ -232,6 +256,7 @@
       "nome": "Veron Clean",
       "segmento": "lava-jato e estética automotiva",
       "bairro": "Petrolina, PE",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/veron-clean/",
       "observacao": ""
@@ -241,6 +266,7 @@
       "nome": "Cabral Lavajato",
       "segmento": "lava-jato e estética automotiva",
       "bairro": "Rio Verde, GO",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/cabral-lavajato/",
       "observacao": ""
@@ -250,6 +276,7 @@
       "nome": "Carvalho Móveis Planejados",
       "segmento": "móveis planejados",
       "bairro": "Rio Verde, GO",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/carvalho-planejados/",
       "observacao": ""
@@ -259,6 +286,7 @@
       "nome": "Val Pet",
       "segmento": "pet shop e tosa",
       "bairro": "Petrolina, PE",
+      "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/val-pet/",
       "observacao": ""
@@ -268,6 +296,7 @@
       "nome": "Blackout Studio Automotivo",
       "segmento": "estética automotiva",
       "bairro": "Ji-Paraná, RO",
+      "data": "2026-12-05",
       "status": "pronta",
       "link": "./demos/blackout-studio/",
       "observacao": ""
@@ -277,6 +306,7 @@
       "nome": "Zapelini Estética Automotiva",
       "segmento": "estética automotiva e restauração de vidros",
       "bairro": "Ji-Paraná, RO",
+      "data": "2026-12-05",
       "status": "pronta",
       "link": "./demos/zapelini/",
       "observacao": ""
@@ -286,6 +316,7 @@
       "nome": "Box 364",
       "segmento": "shopping automotivo",
       "bairro": "Ji-Paraná, RO",
+      "data": "2026-12-05",
       "status": "pronta",
       "link": "./demos/box-364/",
       "observacao": ""
@@ -295,6 +326,7 @@
       "nome": "GA Lavagem Automotiva",
       "segmento": "lavagem automotiva",
       "bairro": "Araguaína, TO",
+      "data": "2026-12-05",
       "status": "pronta",
       "link": "./demos/ga-lavagem/",
       "observacao": ""
@@ -304,6 +336,7 @@
       "nome": "Ponto Pet",
       "segmento": "banho, tosa e pet store",
       "bairro": "Ji-Paraná, RO",
+      "data": "2026-12-05",
       "status": "pronta",
       "link": "./demos/ponto-pet/",
       "observacao": ""
@@ -313,6 +346,7 @@
       "nome": "Recanto Pet",
       "segmento": "pet shop, banho e tosa",
       "bairro": "Ji-Paraná, RO",
+      "data": "2026-12-05",
       "status": "pronta",
       "link": "./demos/recanto-pet/",
       "observacao": ""
@@ -322,6 +356,7 @@
       "nome": "PetCão Banho e Tosa",
       "segmento": "banho e tosa",
       "bairro": "Araguaína, TO",
+      "data": "2026-12-05",
       "status": "pronta",
       "link": "./demos/petcao/",
       "observacao": ""
@@ -331,6 +366,7 @@
       "nome": "Pet Point",
       "segmento": "pet shop e estética pet",
       "bairro": "Araguaína, TO",
+      "data": "2026-12-05",
       "status": "pronta",
       "link": "./demos/pet-point/",
       "observacao": ""
@@ -340,6 +376,7 @@
       "nome": "Weplan Móveis Planejados",
       "segmento": "móveis planejados",
       "bairro": "Ji-Paraná, RO",
+      "data": "2026-12-05",
       "status": "pronta",
       "link": "./demos/weplan/",
       "observacao": ""
@@ -349,6 +386,7 @@
       "nome": "MV Start Móveis Planejados",
       "segmento": "móveis planejados",
       "bairro": "Ji-Paraná, RO",
+      "data": "2026-12-05",
       "status": "pronta",
       "link": "./demos/mv-start/",
       "observacao": ""

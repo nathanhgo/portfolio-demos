@@ -88,3 +88,8 @@ não diz: decisão, beco sem saída, armadilha.
 
 - Ji-Paraná e Araguaína; ainda sem contato com os negócios
 - Home com busca (nome, ramo, cidade) e 10 itens por página, mais recentes primeiro (`assets/home.js`)
+
+## 2026-12-05: filtros, ordenação e data na home
+
+- Cada demo tem `data` no `demos.json` (preenchida pelo primeiro commit; o gerador mantém e dá a data do dia às novas)
+- Filtros por estado, cidade e data; ordenação por data, nome ou cidade; coluna de data na lista

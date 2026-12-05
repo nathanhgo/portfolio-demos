@@ -14,15 +14,18 @@ const template = await readFile(join(raiz, "site", "home.template.html"), "utf8"
 const escapar = (s = "") => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 const publicas = (cfg.demos ?? []).filter((d) => d.status !== "modelo");
-// mais recentes primeiro
-const linhas = publicas.toReversed().map((d) => {
-  const meta = [d.segmento, d.bairro].filter(Boolean).join(" · ");
-  const status = "prévia";
-  return `      <li data-busca="${escapar([d.nome, d.segmento, d.bairro].filter(Boolean).join(" "))}">
+const dataBr = (iso = "") => iso.split("-").reverse().join("/");
+// mais recentes primeiro; no mesmo dia, a última registrada vem antes
+const ordenadas = publicas.toReversed().sort((a, b) => (b.data ?? "").localeCompare(a.data ?? ""));
+const linhas = ordenadas.map((d) => {
+  const [cidade = "", uf = ""] = (d.bairro ?? "").split(",").map((s) => s.trim());
+  const busca = [d.nome, d.segmento, d.bairro].filter(Boolean).join(" ");
+  return `      <li data-busca="${escapar(busca)}" data-nome="${escapar(d.nome)}" data-cidade="${escapar(cidade)}" data-uf="${escapar(uf)}" data-data="${escapar(d.data)}">
         <a class="item" href="${escapar(d.link)}">
           <span class="item-nome">${escapar(d.nome)}</span>
-          <span class="item-status">${status}</span>
-          <span class="item-meta">${escapar(meta)}</span>
+          <span class="item-meta">${escapar(d.segmento)}</span>
+          <span class="item-local">${escapar(d.bairro)}</span>
+          <time class="item-data" datetime="${escapar(d.data)}">${escapar(dataBr(d.data))}</time>
         </a>
       </li>`;
 });

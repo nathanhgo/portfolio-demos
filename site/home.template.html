@@ -28,8 +28,23 @@
     <div class="busca" id="busca-controles" hidden>
       <label for="busca">Buscar por nome, ramo ou cidade</label>
       <input id="busca" type="search" placeholder="Ex.: pet shop, Araguaína" autocomplete="off">
-      <p class="small muted" id="busca-contagem" role="status"></p>
+      <div class="filtros">
+        <label>Estado<select id="filtro-uf"><option value="">Todos</option></select></label>
+        <label>Cidade<select id="filtro-cidade"><option value="">Todas</option></select></label>
+        <label>Data<select id="filtro-data"><option value="">Todas</option></select></label>
+        <label>Ordenar por<select id="ordem">
+          <option value="recentes">Mais recentes</option>
+          <option value="antigas">Mais antigas</option>
+          <option value="nome">Nome (A a Z)</option>
+          <option value="cidade">Cidade (A a Z)</option>
+        </select></label>
+      </div>
+      <div class="filtros-rodape">
+        <p class="small muted" id="busca-contagem" role="status"></p>
+        <button type="button" class="limpar" id="limpar" hidden>Limpar filtros</button>
+      </div>
     </div>
+    <div class="lista-cabecalho" aria-hidden="true"><span>Negócio</span><span>Cidade</span><span>Data</span></div>
     <ul class="lista" id="lista-demos">
 {{DEMOS_LISTA}}
     </ul>
