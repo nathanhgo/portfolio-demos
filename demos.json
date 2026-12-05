@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-05",
   "nota": "Status: modelo (referência interna) · pendente (demo feita, faltam confirmações do dono, marcadas com TROCAR no HTML) · pronta (nada pendente).",
   "demos": [
     {
@@ -261,6 +261,96 @@
       "bairro": "Petrolina, PE",
       "status": "pronta",
       "link": "./demos/val-pet/",
+      "observacao": ""
+    },
+    {
+      "slug": "blackout-studio",
+      "nome": "Blackout Studio Automotivo",
+      "segmento": "estética automotiva",
+      "bairro": "Ji-Paraná, RO",
+      "status": "pronta",
+      "link": "./demos/blackout-studio/",
+      "observacao": ""
+    },
+    {
+      "slug": "zapelini",
+      "nome": "Zapelini Estética Automotiva",
+      "segmento": "estética automotiva e restauração de vidros",
+      "bairro": "Ji-Paraná, RO",
+      "status": "pronta",
+      "link": "./demos/zapelini/",
+      "observacao": ""
+    },
+    {
+      "slug": "box-364",
+      "nome": "Box 364",
+      "segmento": "shopping automotivo",
+      "bairro": "Ji-Paraná, RO",
+      "status": "pronta",
+      "link": "./demos/box-364/",
+      "observacao": ""
+    },
+    {
+      "slug": "ga-lavagem",
+      "nome": "GA Lavagem Automotiva",
+      "segmento": "lavagem automotiva",
+      "bairro": "Araguaína, TO",
+      "status": "pronta",
+      "link": "./demos/ga-lavagem/",
+      "observacao": ""
+    },
+    {
+      "slug": "ponto-pet",
+      "nome": "Ponto Pet",
+      "segmento": "banho, tosa e pet store",
+      "bairro": "Ji-Paraná, RO",
+      "status": "pronta",
+      "link": "./demos/ponto-pet/",
+      "observacao": ""
+    },
+    {
+      "slug": "recanto-pet",
+      "nome": "Recanto Pet",
+      "segmento": "pet shop, banho e tosa",
+      "bairro": "Ji-Paraná, RO",
+      "status": "pronta",
+      "link": "./demos/recanto-pet/",
+      "observacao": ""
+    },
+    {
+      "slug": "petcao",
+      "nome": "PetCão Banho e Tosa",
+      "segmento": "banho e tosa",
+      "bairro": "Araguaína, TO",
+      "status": "pronta",
+      "link": "./demos/petcao/",
+      "observacao": ""
+    },
+    {
+      "slug": "pet-point",
+      "nome": "Pet Point",
+      "segmento": "pet shop e estética pet",
+      "bairro": "Araguaína, TO",
+      "status": "pronta",
+      "link": "./demos/pet-point/",
+      "observacao": ""
+    },
+    {
+      "slug": "weplan",
+      "nome": "Weplan Móveis Planejados",
+      "segmento": "móveis planejados",
+      "bairro": "Ji-Paraná, RO",
+      "status": "pronta",
+      "link": "./demos/weplan/",
+      "observacao": ""
+    },
+    {
+      "slug": "mv-start",
+      "nome": "MV Start Móveis Planejados",
+      "segmento": "móveis planejados",
+      "bairro": "Ji-Paraná, RO",
+      "status": "pronta",
+      "link": "./demos/mv-start/",
       "observacao": ""
     }
   ]

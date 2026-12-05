@@ -25,9 +25,19 @@
 
   <section class="section">
     <p class="label">demonstrações publicadas · atualizado em {{ATUALIZADO}}</p>
-    <ul class="lista">
+    <div class="busca" id="busca-controles" hidden>
+      <label for="busca">Buscar por nome, ramo ou cidade</label>
+      <input id="busca" type="search" placeholder="Ex.: pet shop, Araguaína" autocomplete="off">
+      <p class="small muted" id="busca-contagem" role="status"></p>
+    </div>
+    <ul class="lista" id="lista-demos">
 {{DEMOS_LISTA}}
     </ul>
+    <nav class="paginacao" id="paginacao" aria-label="Páginas da lista" hidden>
+      <button type="button" class="btn btn--ghost" data-passo="-1">Anterior</button>
+      <span class="small muted" id="pagina-atual"></span>
+      <button type="button" class="btn btn--ghost" data-passo="1">Próxima</button>
+    </nav>
   </section>
 
   <section class="section">
@@ -60,5 +70,6 @@
     Contato: <a href="mailto:nathanhguimaraes@gmail.com">nathanhguimaraes@gmail.com</a> · <a href="https://wa.me/5512997640390" rel="noopener">WhatsApp</a> · <a href="https://nathanguimaraes.com.br/" rel="noopener">nathanguimaraes.com.br</a></p>
   </div>
 </footer>
+<script src="./assets/home.js" defer></script>
 </body>
 </html>

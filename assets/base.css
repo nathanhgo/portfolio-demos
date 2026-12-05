@@ -119,6 +119,18 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: var(--gap-lg) 0; }
 }
 .item-interno { color: var(--ink-soft); }
 
+/* busca e paginação da home */
+.lista li[hidden], .busca[hidden], .paginacao[hidden] { display: none; }
+.busca { margin-bottom: var(--gap); scroll-margin-top: var(--gap); }
+.busca label { display: block; font-weight: 600; margin-bottom: .4rem; }
+.busca input {
+  width: 100%; min-height: var(--tap); padding: .7rem .9rem; font: inherit; color: var(--ink);
+  background: var(--paper); border: 1px solid var(--ink-soft); border-radius: var(--radius);
+}
+.busca p { margin: .5rem 0 0; }
+.paginacao { display: flex; align-items: center; justify-content: space-between; gap: var(--gap); margin-top: var(--gap); }
+.paginacao .btn:disabled { opacity: .4; cursor: default; filter: none; }
+
 /* tabela de duas colunas: precisa caber em 390px sem estourar (revisão em 430px de viewport) */
 table.simples { width: 100%; border-collapse: collapse; font-size: .95rem; table-layout: fixed; }
 table.simples th { width: 40%; }

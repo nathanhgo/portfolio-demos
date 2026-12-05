@@ -14,10 +14,11 @@ const template = await readFile(join(raiz, "site", "home.template.html"), "utf8"
 const escapar = (s = "") => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 const publicas = (cfg.demos ?? []).filter((d) => d.status !== "modelo");
-const linhas = publicas.map((d) => {
+// mais recentes primeiro
+const linhas = publicas.toReversed().map((d) => {
   const meta = [d.segmento, d.bairro].filter(Boolean).join(" · ");
   const status = "prévia";
-  return `      <li>
+  return `      <li data-busca="${escapar([d.nome, d.segmento, d.bairro].filter(Boolean).join(" "))}">
         <a class="item" href="${escapar(d.link)}">
           <span class="item-nome">${escapar(d.nome)}</span>
           <span class="item-status">${status}</span>

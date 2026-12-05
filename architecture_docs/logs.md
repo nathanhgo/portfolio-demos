@@ -83,3 +83,8 @@ não diz: decisão, beco sem saída, armadilha.
 - Recusou; demo removida e slug em REMOVIDAS no gerador
 
 ## 2026-12-03: leva 3 (10 demos) em Chapecó, Petrolina e Rio Verde
+
+## 2026-12-05: leva 4 (10 demos) e busca na home
+
+- Ji-Paraná e Araguaína; ainda sem contato com os negócios
+- Home com busca (nome, ramo, cidade) e 10 itens por página, mais recentes primeiro (`assets/home.js`)

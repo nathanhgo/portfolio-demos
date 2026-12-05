@@ -22,6 +22,7 @@ Depende de o Nathan definir quais negócios serão abordados primeiro.
 - [x] Demo 3 — Stylus Moda (moda, 4 lojas na Cidade Salvador, com troca de unidade)
 - [x] Home atualizada com as demos (`demos.json` + build)
 - [x] Verificação com `node scripts/check.mjs`
+- [x] Busca e paginação na home
 
 ## Fase 2 — Material de venda
 

@@ -24,205 +24,285 @@
   </section>
 
   <section class="section">
-    <p class="label">demonstrações publicadas · atualizado em 2026-12-03</p>
-    <ul class="lista">
-      <li>
-        <a class="item" href="./demos/rei-clean/">
-          <span class="item-nome">Rei Clean</span>
+    <p class="label">demonstrações publicadas · atualizado em 2026-12-05</p>
+    <div class="busca" id="busca-controles" hidden>
+      <label for="busca">Buscar por nome, ramo ou cidade</label>
+      <input id="busca" type="search" placeholder="Ex.: pet shop, Araguaína" autocomplete="off">
+      <p class="small muted" id="busca-contagem" role="status"></p>
+    </div>
+    <ul class="lista" id="lista-demos">
+      <li data-busca="MV Start Móveis Planejados móveis planejados Ji-Paraná, RO">
+        <a class="item" href="./demos/mv-start/">
+          <span class="item-nome">MV Start Móveis Planejados</span>
           <span class="item-status">prévia</span>
-          <span class="item-meta">limpeza de estofados e ar-condicionado · Maringá, PR</span>
+          <span class="item-meta">móveis planejados · Ji-Paraná, RO</span>
         </a>
       </li>
-      <li>
-        <a class="item" href="./demos/tortolacar-detail/">
-          <span class="item-nome">TortolaCar Detail</span>
+      <li data-busca="Weplan Móveis Planejados móveis planejados Ji-Paraná, RO">
+        <a class="item" href="./demos/weplan/">
+          <span class="item-nome">Weplan Móveis Planejados</span>
           <span class="item-status">prévia</span>
-          <span class="item-meta">estética automotiva · Maringá, PR</span>
+          <span class="item-meta">móveis planejados · Ji-Paraná, RO</span>
         </a>
       </li>
-      <li>
-        <a class="item" href="./demos/fj-car-service/">
-          <span class="item-nome">FJ Car Service</span>
+      <li data-busca="Pet Point pet shop e estética pet Araguaína, TO">
+        <a class="item" href="./demos/pet-point/">
+          <span class="item-nome">Pet Point</span>
           <span class="item-status">prévia</span>
-          <span class="item-meta">estética automotiva · Maringá, PR</span>
+          <span class="item-meta">pet shop e estética pet · Araguaína, TO</span>
         </a>
       </li>
-      <li>
-        <a class="item" href="./demos/loft-beauty/">
-          <span class="item-nome">Loft Beauty</span>
+      <li data-busca="PetCão Banho e Tosa banho e tosa Araguaína, TO">
+        <a class="item" href="./demos/petcao/">
+          <span class="item-nome">PetCão Banho e Tosa</span>
           <span class="item-status">prévia</span>
-          <span class="item-meta">salão de beleza · Sorriso, MT</span>
+          <span class="item-meta">banho e tosa · Araguaína, TO</span>
         </a>
       </li>
-      <li>
-        <a class="item" href="./demos/salao-issa-dilly/">
-          <span class="item-nome">Salão Issa Dilly</span>
+      <li data-busca="Recanto Pet pet shop, banho e tosa Ji-Paraná, RO">
+        <a class="item" href="./demos/recanto-pet/">
+          <span class="item-nome">Recanto Pet</span>
           <span class="item-status">prévia</span>
-          <span class="item-meta">salão de beleza e head spa · Sorriso, MT</span>
+          <span class="item-meta">pet shop, banho e tosa · Ji-Paraná, RO</span>
         </a>
       </li>
-      <li>
-        <a class="item" href="./demos/estudio-car/">
-          <span class="item-nome">Estúdio Car</span>
+      <li data-busca="Ponto Pet banho, tosa e pet store Ji-Paraná, RO">
+        <a class="item" href="./demos/ponto-pet/">
+          <span class="item-nome">Ponto Pet</span>
           <span class="item-status">prévia</span>
-          <span class="item-meta">lava-rápido e estética automotiva · Sorriso, MT</span>
+          <span class="item-meta">banho, tosa e pet store · Ji-Paraná, RO</span>
         </a>
       </li>
-      <li>
-        <a class="item" href="./demos/alfa-studio-automotivo/">
-          <span class="item-nome">Alfa Studio Automotivo</span>
+      <li data-busca="GA Lavagem Automotiva lavagem automotiva Araguaína, TO">
+        <a class="item" href="./demos/ga-lavagem/">
+          <span class="item-nome">GA Lavagem Automotiva</span>
           <span class="item-status">prévia</span>
-          <span class="item-meta">funilaria e pintura automotiva · Luís Eduardo Magalhães, BA</span>
+          <span class="item-meta">lavagem automotiva · Araguaína, TO</span>
         </a>
       </li>
-      <li>
-        <a class="item" href="./demos/new-face-estetica/">
-          <span class="item-nome">New Face Estética</span>
+      <li data-busca="Box 364 shopping automotivo Ji-Paraná, RO">
+        <a class="item" href="./demos/box-364/">
+          <span class="item-nome">Box 364</span>
           <span class="item-status">prévia</span>
-          <span class="item-meta">estética · Caldas Novas, GO</span>
+          <span class="item-meta">shopping automotivo · Ji-Paraná, RO</span>
         </a>
       </li>
-      <li>
-        <a class="item" href="./demos/das-bellas/">
-          <span class="item-nome">Das Bellas</span>
+      <li data-busca="Zapelini Estética Automotiva estética automotiva e restauração de vidros Ji-Paraná, RO">
+        <a class="item" href="./demos/zapelini/">
+          <span class="item-nome">Zapelini Estética Automotiva</span>
           <span class="item-status">prévia</span>
-          <span class="item-meta">centro de beleza · Luís Eduardo Magalhães, BA</span>
+          <span class="item-meta">estética automotiva e restauração de vidros · Ji-Paraná, RO</span>
         </a>
       </li>
-      <li>
-        <a class="item" href="./demos/realce-bronze/">
-          <span class="item-nome">Realce Bronze</span>
+      <li data-busca="Blackout Studio Automotivo estética automotiva Ji-Paraná, RO">
+        <a class="item" href="./demos/blackout-studio/">
+          <span class="item-nome">Blackout Studio Automotivo</span>
           <span class="item-status">prévia</span>
-          <span class="item-meta">bronzeamento e estética · Luís Eduardo Magalhães, BA</span>
+          <span class="item-meta">estética automotiva · Ji-Paraná, RO</span>
         </a>
       </li>
-      <li>
-        <a class="item" href="./demos/eco-estetica/">
-          <span class="item-nome">ECO Estética</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">lava-rápido e estética automotiva · Maringá, PR</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/ps-detail/">
-          <span class="item-nome">PS Detail</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">estética automotiva · Maringá, PR</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/sofa-e-vidro-limpo/">
-          <span class="item-nome">Sofá &amp; Vidro Limpo</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">limpeza de estofados e vidros · Maringá, PR</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/la-cuidare/">
-          <span class="item-nome">Lá Cuidarê</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">massoterapia e terapias integrativas · Sorriso, MT</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/selectos-detalhamento/">
-          <span class="item-nome">Selectos</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">detalhamento automotivo · Sorriso, MT</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/maos-de-cera/">
-          <span class="item-nome">Mãos de Cera</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">depilação e estética · Caldas Novas, GO</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/studio-tracy-evelyn/">
-          <span class="item-nome">Studio Tracy Evelyn</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">salão, maquiagem e unhas · Caldas Novas, GO</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/sullivan-car/">
-          <span class="item-nome">Sullivan Car</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">estética automotiva · Luís Eduardo Magalhães, BA</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/av-beauty/">
-          <span class="item-nome">AV Beauty</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">salão de beleza · Luís Eduardo Magalhães, BA</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/black-studio/">
-          <span class="item-nome">Black Studio</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">estética automotiva · Chapecó, SC</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/joacarwash/">
-          <span class="item-nome">Joacarwash</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">centro de estética automotiva · Chapecó, SC</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/super-limpo/">
-          <span class="item-nome">Super Limpo</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">limpeza de estofados · Chapecó e Xanxerê, SC</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/pet-spa-petrolina/">
-          <span class="item-nome">PET SPA Petrolina</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">pet shop, banho, tosa e creche · Petrolina, PE</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/porto-blanc/">
-          <span class="item-nome">Porto Blanc Pet Shop</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">pet shop e clínica veterinária · Petrolina, PE</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/veron-clean/">
-          <span class="item-nome">Veron Clean</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">lava-jato e estética automotiva · Petrolina, PE</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/cabral-lavajato/">
-          <span class="item-nome">Cabral Lavajato</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">lava-jato e estética automotiva · Rio Verde, GO</span>
-        </a>
-      </li>
-      <li>
-        <a class="item" href="./demos/carvalho-planejados/">
-          <span class="item-nome">Carvalho Móveis Planejados</span>
-          <span class="item-status">prévia</span>
-          <span class="item-meta">móveis planejados · Rio Verde, GO</span>
-        </a>
-      </li>
-      <li>
+      <li data-busca="Val Pet pet shop e tosa Petrolina, PE">
         <a class="item" href="./demos/val-pet/">
           <span class="item-nome">Val Pet</span>
           <span class="item-status">prévia</span>
           <span class="item-meta">pet shop e tosa · Petrolina, PE</span>
         </a>
       </li>
+      <li data-busca="Carvalho Móveis Planejados móveis planejados Rio Verde, GO">
+        <a class="item" href="./demos/carvalho-planejados/">
+          <span class="item-nome">Carvalho Móveis Planejados</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">móveis planejados · Rio Verde, GO</span>
+        </a>
+      </li>
+      <li data-busca="Cabral Lavajato lava-jato e estética automotiva Rio Verde, GO">
+        <a class="item" href="./demos/cabral-lavajato/">
+          <span class="item-nome">Cabral Lavajato</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">lava-jato e estética automotiva · Rio Verde, GO</span>
+        </a>
+      </li>
+      <li data-busca="Veron Clean lava-jato e estética automotiva Petrolina, PE">
+        <a class="item" href="./demos/veron-clean/">
+          <span class="item-nome">Veron Clean</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">lava-jato e estética automotiva · Petrolina, PE</span>
+        </a>
+      </li>
+      <li data-busca="Porto Blanc Pet Shop pet shop e clínica veterinária Petrolina, PE">
+        <a class="item" href="./demos/porto-blanc/">
+          <span class="item-nome">Porto Blanc Pet Shop</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">pet shop e clínica veterinária · Petrolina, PE</span>
+        </a>
+      </li>
+      <li data-busca="PET SPA Petrolina pet shop, banho, tosa e creche Petrolina, PE">
+        <a class="item" href="./demos/pet-spa-petrolina/">
+          <span class="item-nome">PET SPA Petrolina</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">pet shop, banho, tosa e creche · Petrolina, PE</span>
+        </a>
+      </li>
+      <li data-busca="Super Limpo limpeza de estofados Chapecó e Xanxerê, SC">
+        <a class="item" href="./demos/super-limpo/">
+          <span class="item-nome">Super Limpo</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">limpeza de estofados · Chapecó e Xanxerê, SC</span>
+        </a>
+      </li>
+      <li data-busca="Joacarwash centro de estética automotiva Chapecó, SC">
+        <a class="item" href="./demos/joacarwash/">
+          <span class="item-nome">Joacarwash</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">centro de estética automotiva · Chapecó, SC</span>
+        </a>
+      </li>
+      <li data-busca="Black Studio estética automotiva Chapecó, SC">
+        <a class="item" href="./demos/black-studio/">
+          <span class="item-nome">Black Studio</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">estética automotiva · Chapecó, SC</span>
+        </a>
+      </li>
+      <li data-busca="AV Beauty salão de beleza Luís Eduardo Magalhães, BA">
+        <a class="item" href="./demos/av-beauty/">
+          <span class="item-nome">AV Beauty</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">salão de beleza · Luís Eduardo Magalhães, BA</span>
+        </a>
+      </li>
+      <li data-busca="Sullivan Car estética automotiva Luís Eduardo Magalhães, BA">
+        <a class="item" href="./demos/sullivan-car/">
+          <span class="item-nome">Sullivan Car</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">estética automotiva · Luís Eduardo Magalhães, BA</span>
+        </a>
+      </li>
+      <li data-busca="Studio Tracy Evelyn salão, maquiagem e unhas Caldas Novas, GO">
+        <a class="item" href="./demos/studio-tracy-evelyn/">
+          <span class="item-nome">Studio Tracy Evelyn</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">salão, maquiagem e unhas · Caldas Novas, GO</span>
+        </a>
+      </li>
+      <li data-busca="Mãos de Cera depilação e estética Caldas Novas, GO">
+        <a class="item" href="./demos/maos-de-cera/">
+          <span class="item-nome">Mãos de Cera</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">depilação e estética · Caldas Novas, GO</span>
+        </a>
+      </li>
+      <li data-busca="Selectos detalhamento automotivo Sorriso, MT">
+        <a class="item" href="./demos/selectos-detalhamento/">
+          <span class="item-nome">Selectos</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">detalhamento automotivo · Sorriso, MT</span>
+        </a>
+      </li>
+      <li data-busca="Lá Cuidarê massoterapia e terapias integrativas Sorriso, MT">
+        <a class="item" href="./demos/la-cuidare/">
+          <span class="item-nome">Lá Cuidarê</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">massoterapia e terapias integrativas · Sorriso, MT</span>
+        </a>
+      </li>
+      <li data-busca="Sofá &amp; Vidro Limpo limpeza de estofados e vidros Maringá, PR">
+        <a class="item" href="./demos/sofa-e-vidro-limpo/">
+          <span class="item-nome">Sofá &amp; Vidro Limpo</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">limpeza de estofados e vidros · Maringá, PR</span>
+        </a>
+      </li>
+      <li data-busca="PS Detail estética automotiva Maringá, PR">
+        <a class="item" href="./demos/ps-detail/">
+          <span class="item-nome">PS Detail</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">estética automotiva · Maringá, PR</span>
+        </a>
+      </li>
+      <li data-busca="ECO Estética lava-rápido e estética automotiva Maringá, PR">
+        <a class="item" href="./demos/eco-estetica/">
+          <span class="item-nome">ECO Estética</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">lava-rápido e estética automotiva · Maringá, PR</span>
+        </a>
+      </li>
+      <li data-busca="Realce Bronze bronzeamento e estética Luís Eduardo Magalhães, BA">
+        <a class="item" href="./demos/realce-bronze/">
+          <span class="item-nome">Realce Bronze</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">bronzeamento e estética · Luís Eduardo Magalhães, BA</span>
+        </a>
+      </li>
+      <li data-busca="Das Bellas centro de beleza Luís Eduardo Magalhães, BA">
+        <a class="item" href="./demos/das-bellas/">
+          <span class="item-nome">Das Bellas</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">centro de beleza · Luís Eduardo Magalhães, BA</span>
+        </a>
+      </li>
+      <li data-busca="New Face Estética estética Caldas Novas, GO">
+        <a class="item" href="./demos/new-face-estetica/">
+          <span class="item-nome">New Face Estética</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">estética · Caldas Novas, GO</span>
+        </a>
+      </li>
+      <li data-busca="Alfa Studio Automotivo funilaria e pintura automotiva Luís Eduardo Magalhães, BA">
+        <a class="item" href="./demos/alfa-studio-automotivo/">
+          <span class="item-nome">Alfa Studio Automotivo</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">funilaria e pintura automotiva · Luís Eduardo Magalhães, BA</span>
+        </a>
+      </li>
+      <li data-busca="Estúdio Car lava-rápido e estética automotiva Sorriso, MT">
+        <a class="item" href="./demos/estudio-car/">
+          <span class="item-nome">Estúdio Car</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">lava-rápido e estética automotiva · Sorriso, MT</span>
+        </a>
+      </li>
+      <li data-busca="Salão Issa Dilly salão de beleza e head spa Sorriso, MT">
+        <a class="item" href="./demos/salao-issa-dilly/">
+          <span class="item-nome">Salão Issa Dilly</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">salão de beleza e head spa · Sorriso, MT</span>
+        </a>
+      </li>
+      <li data-busca="Loft Beauty salão de beleza Sorriso, MT">
+        <a class="item" href="./demos/loft-beauty/">
+          <span class="item-nome">Loft Beauty</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">salão de beleza · Sorriso, MT</span>
+        </a>
+      </li>
+      <li data-busca="FJ Car Service estética automotiva Maringá, PR">
+        <a class="item" href="./demos/fj-car-service/">
+          <span class="item-nome">FJ Car Service</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">estética automotiva · Maringá, PR</span>
+        </a>
+      </li>
+      <li data-busca="TortolaCar Detail estética automotiva Maringá, PR">
+        <a class="item" href="./demos/tortolacar-detail/">
+          <span class="item-nome">TortolaCar Detail</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">estética automotiva · Maringá, PR</span>
+        </a>
+      </li>
+      <li data-busca="Rei Clean limpeza de estofados e ar-condicionado Maringá, PR">
+        <a class="item" href="./demos/rei-clean/">
+          <span class="item-nome">Rei Clean</span>
+          <span class="item-status">prévia</span>
+          <span class="item-meta">limpeza de estofados e ar-condicionado · Maringá, PR</span>
+        </a>
+      </li>
     </ul>
+    <nav class="paginacao" id="paginacao" aria-label="Páginas da lista" hidden>
+      <button type="button" class="btn btn--ghost" data-passo="-1">Anterior</button>
+      <span class="small muted" id="pagina-atual"></span>
+      <button type="button" class="btn btn--ghost" data-passo="1">Próxima</button>
+    </nav>
   </section>
 
   <section class="section">
@@ -255,5 +335,6 @@
     Contato: <a href="mailto:nathanhguimaraes@gmail.com">nathanhguimaraes@gmail.com</a> · <a href="https://wa.me/5512997640390" rel="noopener">WhatsApp</a> · <a href="https://nathanguimaraes.com.br/" rel="noopener">nathanguimaraes.com.br</a></p>
   </div>
 </footer>
+<script src="./assets/home.js" defer></script>
 </body>
 </html>
