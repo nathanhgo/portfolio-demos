@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-05",
+  "atualizado": "2026-12-06",
   "nota": "Status: modelo (referência interna) · pendente (demo feita, faltam confirmações do dono, marcadas com TROCAR no HTML) · pronta (nada pendente).",
   "demos": [
     {
@@ -389,6 +389,106 @@
       "data": "2026-12-05",
       "status": "pronta",
       "link": "./demos/mv-start/",
+      "observacao": ""
+    },
+    {
+      "slug": "jatoba-lava-jato",
+      "nome": "Jatobá Lava Jato",
+      "segmento": "lava jato aberto aos domingos",
+      "bairro": "Palmas, TO",
+      "data": "2026-12-06",
+      "status": "pronta",
+      "link": "./demos/jatoba-lava-jato/",
+      "observacao": ""
+    },
+    {
+      "slug": "dl-lava-car",
+      "nome": "DL Lava Car",
+      "segmento": "lava car, estética automotiva e conveniência",
+      "bairro": "Palmas, TO",
+      "data": "2026-12-06",
+      "status": "pronta",
+      "link": "./demos/dl-lava-car/",
+      "observacao": ""
+    },
+    {
+      "slug": "elite-car-delivery",
+      "nome": "Elite Car Delivery",
+      "segmento": "estética automotiva e lava jato",
+      "bairro": "Palmas, TO",
+      "data": "2026-12-06",
+      "status": "pronta",
+      "link": "./demos/elite-car-delivery/",
+      "observacao": ""
+    },
+    {
+      "slug": "lava-jato-elite-mobile",
+      "nome": "Lava Jato Elite Mobile",
+      "segmento": "lava jato",
+      "bairro": "Rondonópolis, MT",
+      "data": "2026-12-06",
+      "status": "pronta",
+      "link": "./demos/lava-jato-elite-mobile/",
+      "observacao": ""
+    },
+    {
+      "slug": "wash-car-sinop",
+      "nome": "Wash Car Lava Jato",
+      "segmento": "lava jato e funilaria",
+      "bairro": "Sinop, MT",
+      "data": "2026-12-06",
+      "status": "pronta",
+      "link": "./demos/wash-car-sinop/",
+      "observacao": ""
+    },
+    {
+      "slug": "gorila-estetica",
+      "nome": "Gorila Estética Automotiva",
+      "segmento": "estética automotiva",
+      "bairro": "Anápolis, GO",
+      "data": "2026-12-06",
+      "status": "pronta",
+      "link": "./demos/gorila-estetica/",
+      "observacao": ""
+    },
+    {
+      "slug": "morada-dos-bichos",
+      "nome": "Morada dos Bichos",
+      "segmento": "banho, tosa e pet shop",
+      "bairro": "Anápolis, GO",
+      "data": "2026-12-06",
+      "status": "pronta",
+      "link": "./demos/morada-dos-bichos/",
+      "observacao": ""
+    },
+    {
+      "slug": "pet-store-imperatriz",
+      "nome": "Pet Store Pet Shop",
+      "segmento": "pet shop, banho e tosa",
+      "bairro": "Imperatriz, MA",
+      "data": "2026-12-06",
+      "status": "pronta",
+      "link": "./demos/pet-store-imperatriz/",
+      "observacao": ""
+    },
+    {
+      "slug": "agrosul",
+      "nome": "AgroSul Pet Center",
+      "segmento": "pet shop e banho e tosa",
+      "bairro": "Caldas Novas, GO",
+      "data": "2026-12-06",
+      "status": "pronta",
+      "link": "./demos/agrosul/",
+      "observacao": ""
+    },
+    {
+      "slug": "domus-pet",
+      "nome": "Domus Pet",
+      "segmento": "pet shop, hotel e creche",
+      "bairro": "Imperatriz, MA",
+      "data": "2026-12-06",
+      "status": "pronta",
+      "link": "./demos/domus-pet/",
       "observacao": ""
     }
   ]

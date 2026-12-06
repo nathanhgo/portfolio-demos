@@ -93,3 +93,7 @@ não diz: decisão, beco sem saída, armadilha.
 
 - Cada demo tem `data` no `demos.json` (preenchida pelo primeiro commit; o gerador mantém e dá a data do dia às novas)
 - Filtros por estado, cidade e data; ordenação por data, nome ou cidade; coluna de data na lista
+
+## 2026-12-06: leva 5 (10 demos) de negócios que abrem no domingo
+
+- Palmas, Rondonópolis, Sinop, Anápolis, Imperatriz e Caldas Novas; ainda sem contato
