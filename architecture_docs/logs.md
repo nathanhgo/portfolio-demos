@@ -101,3 +101,7 @@ não diz: decisão, beco sem saída, armadilha.
 ## 2026-12-07: leva 6 (10 demos) em Dourados
 
 - Pet shops, lava rápidos e marcenarias; ainda sem contato
+
+## 2026-12-07: demo rei-clean removida
+
+- Negócio recusou; prévia retirada

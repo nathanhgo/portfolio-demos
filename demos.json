@@ -12,16 +12,6 @@
       "observacao": "Dados fictícios. Copie esta pasta para criar uma demo nova."
     },
     {
-      "slug": "rei-clean",
-      "nome": "Rei Clean",
-      "segmento": "limpeza de estofados e ar-condicionado",
-      "bairro": "Maringá, PR",
-      "data": "2026-12-02",
-      "status": "pronta",
-      "link": "./demos/rei-clean/",
-      "observacao": ""
-    },
-    {
       "slug": "tortolacar-detail",
       "nome": "TortolaCar Detail",
       "segmento": "estética automotiva",
