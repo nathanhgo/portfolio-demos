@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-06",
+  "atualizado": "2026-12-07",
   "nota": "Status: modelo (referência interna) · pendente (demo feita, faltam confirmações do dono, marcadas com TROCAR no HTML) · pronta (nada pendente).",
   "demos": [
     {
@@ -329,16 +329,6 @@
       "data": "2026-12-05",
       "status": "pronta",
       "link": "./demos/ga-lavagem/",
-      "observacao": ""
-    },
-    {
-      "slug": "ponto-pet",
-      "nome": "Ponto Pet",
-      "segmento": "banho, tosa e pet store",
-      "bairro": "Ji-Paraná, RO",
-      "data": "2026-12-05",
-      "status": "pronta",
-      "link": "./demos/ponto-pet/",
       "observacao": ""
     },
     {
