@@ -480,6 +480,106 @@
       "status": "pronta",
       "link": "./demos/domus-pet/",
       "observacao": ""
+    },
+    {
+      "slug": "garras-e-patas",
+      "nome": "Garras & Patas",
+      "segmento": "estética animal, banho e tosa",
+      "bairro": "Dourados, MS",
+      "data": "2026-12-07",
+      "status": "pronta",
+      "link": "./demos/garras-e-patas/",
+      "observacao": ""
+    },
+    {
+      "slug": "petcare-dourados",
+      "nome": "PetCare",
+      "segmento": "pet shop",
+      "bairro": "Dourados, MS",
+      "data": "2026-12-07",
+      "status": "pronta",
+      "link": "./demos/petcare-dourados/",
+      "observacao": ""
+    },
+    {
+      "slug": "beleza-pet",
+      "nome": "Beleza Pet",
+      "segmento": "banho, tosa e pet shop",
+      "bairro": "Dourados, MS",
+      "data": "2026-12-07",
+      "status": "pronta",
+      "link": "./demos/beleza-pet/",
+      "observacao": ""
+    },
+    {
+      "slug": "lud-banho-e-tosa",
+      "nome": "Lud Banho e Tosa",
+      "segmento": "banho e tosa",
+      "bairro": "Dourados, MS",
+      "data": "2026-12-07",
+      "status": "pronta",
+      "link": "./demos/lud-banho-e-tosa/",
+      "observacao": ""
+    },
+    {
+      "slug": "pet-la-pet",
+      "nome": "Pet la Pet",
+      "segmento": "banho e tosa",
+      "bairro": "Dourados, MS",
+      "data": "2026-12-07",
+      "status": "pronta",
+      "link": "./demos/pet-la-pet/",
+      "observacao": ""
+    },
+    {
+      "slug": "flash-lavagem-expressa",
+      "nome": "Flash Lavagem Expressa",
+      "segmento": "lavagem expressa de carros",
+      "bairro": "Dourados, MS",
+      "data": "2026-12-07",
+      "status": "pronta",
+      "link": "./demos/flash-lavagem-expressa/",
+      "observacao": ""
+    },
+    {
+      "slug": "janaina-lava-car",
+      "nome": "Janaina Lava Car",
+      "segmento": "lava rápido",
+      "bairro": "Dourados, MS",
+      "data": "2026-12-07",
+      "status": "pronta",
+      "link": "./demos/janaina-lava-car/",
+      "observacao": ""
+    },
+    {
+      "slug": "vintage-lava-car",
+      "nome": "Vintage Lava Car",
+      "segmento": "lava rápido",
+      "bairro": "Dourados, MS",
+      "data": "2026-12-07",
+      "status": "pronta",
+      "link": "./demos/vintage-lava-car/",
+      "observacao": ""
+    },
+    {
+      "slug": "marcenaria-modulare",
+      "nome": "Marcenaria Modulare",
+      "segmento": "móveis planejados e corte CNC",
+      "bairro": "Dourados, MS",
+      "data": "2026-12-07",
+      "status": "pronta",
+      "link": "./demos/marcenaria-modulare/",
+      "observacao": ""
+    },
+    {
+      "slug": "art-nobre",
+      "nome": "Art Nobre",
+      "segmento": "marcenaria e marmoraria de alto padrão",
+      "bairro": "Dourados, MS",
+      "data": "2026-12-07",
+      "status": "pronta",
+      "link": "./demos/art-nobre/",
+      "observacao": ""
     }
   ]
 }

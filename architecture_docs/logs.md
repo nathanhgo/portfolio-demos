@@ -97,3 +97,7 @@ não diz: decisão, beco sem saída, armadilha.
 ## 2026-12-06: leva 5 (10 demos) de negócios que abrem no domingo
 
 - Palmas, Rondonópolis, Sinop, Anápolis, Imperatriz e Caldas Novas; ainda sem contato
+
+## 2026-12-07: leva 6 (10 demos) em Dourados
+
+- Pet shops, lava rápidos e marcenarias; ainda sem contato
