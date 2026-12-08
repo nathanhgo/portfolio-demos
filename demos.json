@@ -62,16 +62,6 @@
       "observacao": ""
     },
     {
-      "slug": "alfa-studio-automotivo",
-      "nome": "Alfa Studio Automotivo",
-      "segmento": "funilaria e pintura automotiva",
-      "bairro": "Luís Eduardo Magalhães, BA",
-      "data": "2026-12-02",
-      "status": "pronta",
-      "link": "./demos/alfa-studio-automotivo/",
-      "observacao": ""
-    },
-    {
       "slug": "new-face-estetica",
       "nome": "New Face Estética",
       "segmento": "estética",
@@ -119,16 +109,6 @@
       "data": "2026-12-03",
       "status": "pronta",
       "link": "./demos/ps-detail/",
-      "observacao": ""
-    },
-    {
-      "slug": "sofa-e-vidro-limpo",
-      "nome": "Sofá & Vidro Limpo",
-      "segmento": "limpeza de estofados e vidros",
-      "bairro": "Maringá, PR",
-      "data": "2026-12-03",
-      "status": "pronta",
-      "link": "./demos/sofa-e-vidro-limpo/",
       "observacao": ""
     },
     {
