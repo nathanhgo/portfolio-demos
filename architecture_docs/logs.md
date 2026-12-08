@@ -105,3 +105,4 @@ não diz: decisão, beco sem saída, armadilha.
 ## 2026-12-07: demo rei-clean removida
 
 - Negócio recusou; prévia retirada
+- 08/12: demo da Estúdio Car refeita sob medida (banner, fotos reais, marca preto e branco), a pedido do lead.

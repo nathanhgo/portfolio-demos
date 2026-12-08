@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07",
+  "atualizado": "2026-12-08",
   "nota": "Status: modelo (referência interna) · pendente (demo feita, faltam confirmações do dono, marcadas com TROCAR no HTML) · pronta (nada pendente).",
   "demos": [
     {
@@ -54,7 +54,7 @@
     {
       "slug": "estudio-car",
       "nome": "Estúdio Car",
-      "segmento": "lava-rápido e estética automotiva",
+      "segmento": "lavagem e detalhamento automotivo",
       "bairro": "Sorriso, MT",
       "data": "2026-12-02",
       "status": "pronta",
