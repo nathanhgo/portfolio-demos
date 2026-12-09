@@ -632,16 +632,6 @@
       "observacao": ""
     },
     {
-      "slug": "favoreto-centro-automotivo",
-      "nome": "Favoreto Centro Automotivo",
-      "segmento": "mecânica e estética automotiva",
-      "bairro": "Maringá, PR",
-      "data": "2026-12-09",
-      "status": "pronta",
-      "link": "./demos/favoreto-centro-automotivo/",
-      "observacao": ""
-    },
-    {
       "slug": "marcao-car",
       "nome": "Marcão Car",
       "segmento": "estética e reparação automotiva",
