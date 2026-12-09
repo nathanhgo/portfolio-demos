@@ -107,3 +107,4 @@ não diz: decisão, beco sem saída, armadilha.
 - Negócio recusou; prévia retirada
 - 08/12: demo da Estúdio Car refeita sob medida (banner, fotos reais, marca preto e branco), a pedido do lead.
 - 08/12: saem as demos de Alfa Studio e Sofá & Vidro Limpo (sem interesse).
+- 09/12: leva 7 (10 demos no modelo v2: Sorriso, Caldas Novas, Maringá, LEM e Araguaína).

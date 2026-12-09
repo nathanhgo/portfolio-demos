@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-08",
+  "atualizado": "2026-12-09",
   "nota": "Status: modelo (referência interna) · pendente (demo feita, faltam confirmações do dono, marcadas com TROCAR no HTML) · pronta (nada pendente).",
   "demos": [
     {
@@ -549,6 +549,106 @@
       "data": "2026-12-07",
       "status": "pronta",
       "link": "./demos/art-nobre/",
+      "observacao": ""
+    },
+    {
+      "slug": "eurocar-estetica",
+      "nome": "Eurocar Estética Automotiva",
+      "segmento": "estética automotiva e PPF",
+      "bairro": "Sorriso, MT",
+      "data": "2026-12-09",
+      "status": "pronta",
+      "link": "./demos/eurocar-estetica/",
+      "observacao": ""
+    },
+    {
+      "slug": "espaco-olga",
+      "nome": "Espaço Olga",
+      "segmento": "salão de beleza",
+      "bairro": "Sorriso, MT",
+      "data": "2026-12-09",
+      "status": "pronta",
+      "link": "./demos/espaco-olga/",
+      "observacao": ""
+    },
+    {
+      "slug": "lorrane-studio",
+      "nome": "Lorrane Guimarães Studio",
+      "segmento": "maquiagem profissional e sobrancelhas",
+      "bairro": "Caldas Novas, GO",
+      "data": "2026-12-09",
+      "status": "pronta",
+      "link": "./demos/lorrane-studio/",
+      "observacao": ""
+    },
+    {
+      "slug": "studio-karine-guerra",
+      "nome": "Studio Karine Guerra",
+      "segmento": "estética e cuidados com a pele",
+      "bairro": "Caldas Novas, GO",
+      "data": "2026-12-09",
+      "status": "pronta",
+      "link": "./demos/studio-karine-guerra/",
+      "observacao": ""
+    },
+    {
+      "slug": "dandara-francielly",
+      "nome": "Dândara Francielly Studio",
+      "segmento": "alisamentos e cuidados com o cabelo",
+      "bairro": "Caldas Novas, GO",
+      "data": "2026-12-09",
+      "status": "pronta",
+      "link": "./demos/dandara-francielly/",
+      "observacao": ""
+    },
+    {
+      "slug": "faxina-boa",
+      "nome": "Faxina Boa Maringá",
+      "segmento": "faxina profissional",
+      "bairro": "Maringá, PR",
+      "data": "2026-12-09",
+      "status": "pronta",
+      "link": "./demos/faxina-boa/",
+      "observacao": ""
+    },
+    {
+      "slug": "higiene-plus",
+      "nome": "Estofados Higiene Plus",
+      "segmento": "higienização de sofás",
+      "bairro": "Sarandi e Maringá, PR",
+      "data": "2026-12-09",
+      "status": "pronta",
+      "link": "./demos/higiene-plus/",
+      "observacao": ""
+    },
+    {
+      "slug": "mineirinhos-martelinho",
+      "nome": "Mineirinhos Martelinho de Ouro",
+      "segmento": "martelinho de ouro",
+      "bairro": "Luís Eduardo Magalhães, BA",
+      "data": "2026-12-09",
+      "status": "pronta",
+      "link": "./demos/mineirinhos-martelinho/",
+      "observacao": ""
+    },
+    {
+      "slug": "favoreto-centro-automotivo",
+      "nome": "Favoreto Centro Automotivo",
+      "segmento": "mecânica e estética automotiva",
+      "bairro": "Maringá, PR",
+      "data": "2026-12-09",
+      "status": "pronta",
+      "link": "./demos/favoreto-centro-automotivo/",
+      "observacao": ""
+    },
+    {
+      "slug": "marcao-car",
+      "nome": "Marcão Car",
+      "segmento": "estética e reparação automotiva",
+      "bairro": "Araguaína, TO",
+      "data": "2026-12-09",
+      "status": "pronta",
+      "link": "./demos/marcao-car/",
       "observacao": ""
     }
   ]
